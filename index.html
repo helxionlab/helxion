@@ -197,4 +197,4 @@ const size=()=>{const w=c.clientWidth,H=c.clientHeight,m=w<800;R.setSize(w,H,fal
 const paint=t=>{h.rotation.x=t*.00022;g.rotation.y+=(mx*.35-.25-g.rotation.y)*.05;g.rotation.x+=(my*.25-g.rotation.x)*.05;pt.rotation.y=t*.00003;R.render(s,cam)};
 const ro=new ResizeObserver(()=>{size();paint(still?4000:performance.now())});ro.observe(c);const io=new IntersectionObserver(e=>on=e[0].isIntersecting);io.observe(c);
 document.getElementById('fb').style.opacity=0;if(!still)R.setAnimationLoop(t=>{if(on)paint(t)});
-</script></body></html>
+</script><script src="videos.js"></script></body></html>
