@@ -1,0 +1,203 @@
+[
+ {
+  "id": "er",
+  "c": "Noticia",
+  "s": "A",
+  "a": "ojo",
+  "t": "Primera terapia que intenta rejuvenecer células del ojo en personas",
+  "f": "2026-10-08",
+  "r": "La recibieron tres pacientes con glaucoma. A los 56 días no hubo efectos graves y dos mejoraron en las pruebas de visión.",
+  "b": [
+   "La terapia ER-100 introduce tres genes en la retina para que sus células recuperen un funcionamiento más joven, sin dejar de ser lo que son.",
+   "Dos de los tres pacientes mejoraron en el campo visual. Ninguno tuvo efectos adversos graves en 56 días.",
+   "El freno: son tres personas, sin grupo de comparación, y los datos los da la propia empresa. El ensayo sigue con dosis más altas."
+  ],
+  "u": "https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/",
+  "n": "Life Biosciences",
+  "g": "primera-terapia-que-intenta-rejuvenecer-celulas-del-ojo-en-personas"
+ },
+ {
+  "id": "hu",
+  "c": "Noticia",
+  "s": "R",
+  "a": "hueso",
+  "t": "Un compuesto hace crecer hueso nuevo en ratones viejos",
+  "f": "2026-12-09",
+  "r": "En tres meses, los machos tratados tenían más de un 50 % más de hueso esponjoso.",
+  "b": [
+   "Investigadores de la Universidad de California en San Diego probaron el compuesto NO-Cbi en ratones de 22 meses, que equivalen a unos 70 años humanos.",
+   "El tratamiento formó hueso nuevo, frenó su pérdida y los huesos resistieron más en las pruebas mecánicas.",
+   "El freno: solo se ha hecho en ratones. El dato del 50 % es de los machos."
+  ],
+  "u": "https://www.sciencedaily.com/releases/2026/12/261209235639.htm",
+  "n": "ScienceDaily",
+  "g": "un-compuesto-hace-crecer-hueso-nuevo-en-ratones-viejos"
+ },
+ {
+  "id": "fg",
+  "c": "Noticia",
+  "s": "R",
+  "a": "genes",
+  "t": "Dos genes alargan la vida de ratones obesos y mayores",
+  "f": "2026-12-01",
+  "r": "La terapia combinó FGF21 y SIRT1. En los ratones delgados, FGF21 redujo la fragilidad.",
+  "b": [
+   "Un virus modificado llevó a las células dos genes relacionados con el metabolismo y la longevidad.",
+   "Los ratones obesos vivieron más, y su obesidad se redujo alrededor de un tercio.",
+   "El freno: es un estudio en ratones, y el efecto sobre la duración de la vida se describe en los obesos."
+  ],
+  "u": "https://www.fightaging.org/archives/2026/12/fgf21-and-sirt1-gene-therapies-improve-health-in-aged-mice/",
+  "n": "Fight Aging!",
+  "g": "dos-genes-alargan-la-vida-de-ratones-obesos-y-mayores"
+ },
+ {
+  "id": "gr",
+  "c": "Noticia",
+  "s": "R",
+  "a": "grasa",
+  "t": "La grasa corporal influye en cómo envejecen los ratones",
+  "f": "2026-12-24",
+  "r": "Potenciar una proteína en el tejido graso alargó la vida de los ratones.",
+  "b": [
+   "El estudio aumentó la proteína DsbA-L en la grasa de ratones. Mejoró su salud en la vejez y vivieron más.",
+   "Los autores encontraron además niveles más altos de una proteína relacionada, SERPINA3, en personas centenarias.",
+   "El freno: encontrar algo en centenarios no demuestra que sea la causa de su longevidad."
+  ],
+  "u": "https://www.nature.com/subjects/ageing",
+  "n": "Nature Aging",
+  "g": "la-grasa-corporal-influye-en-como-envejecen-los-ratones"
+ },
+ {
+  "id": "ub",
+  "c": "Noticia",
+  "s": "A",
+  "a": "gota",
+  "t": "Un fármaco contra células envejecidas del ojo no cumple su objetivo",
+  "f": "2026-12-01",
+  "r": "Mejoró la visión unas cinco letras, pero no demostró estar a la altura del tratamiento habitual.",
+  "b": [
+   "El ensayo ASPIRE probó UBX1325 en 52 pacientes con edema macular.",
+   "Se toleró bien y la visión mejoró unas cinco letras de media.",
+   "El freno: no alcanzó el objetivo estadístico frente al aflibercept, el fármaco que ya se usa. Los resultados que no salen también son noticia."
+  ],
+  "u": "https://www.fightaging.org/archives/2026/12/details-on-unity-biotechnologys-failed-aspire-trial-for-macular-degeneration/",
+  "n": "Fight Aging!",
+  "g": "un-farmaco-contra-celulas-envejecidas-del-ojo-no-cumple-su-objetivo"
+ },
+ {
+  "id": "rento",
+  "c": "IA",
+  "s": "A",
+  "a": "molecula",
+  "t": "Rentosertib: el fármaco que diseñó una IA",
+  "f": "2026-09-07",
+  "r": "Insilico Medicine usó IA para encontrar la diana y para diseñar la molécula. Se creó para la fibrosis pulmonar idiopática.",
+  "b": [
+   "Insilico Medicine usó IA para encontrar la diana y para diseñar la molécula. Se creó para la fibrosis pulmonar idiopática.",
+   "En el análisis, publicado en Nature Biotechnology, seis relojes biológicos independientes dieron una edad más baja que con placebo. El mayor efecto fue en la semana 4, de unos 3 a 4 años.",
+   "El freno: 42 pacientes, todos con una enfermedad pulmonar. No se ha probado en personas sanas, y que baje un reloj no demuestra que se viva más."
+  ],
+  "u": "https://the-decoder.com/ai-designed-drug-appears-to-turn-back-the-bodys-biological-clock-in-early-trial/",
+  "n": "The Decoder",
+  "g": "rentosertib-el-farmaco-que-diseno-una-ia"
+ },
+ {
+  "id": "kit",
+  "c": "IA",
+  "s": "T",
+  "a": "cubos",
+  "t": "Un kit de IA abierto para investigar el envejecimiento",
+  "f": "2026-09-17",
+  "r": "Incluye modelos de lenguaje y una prueba para medir cuánto saben de longevidad.",
+  "b": [
+   "Insilico Medicine presentó en la revista Cell un conjunto abierto con LongevityBench, Longevity-LLMs y LongevityClaw.",
+   "La idea es que cualquier laboratorio pueda usar y comparar modelos de IA aplicados al envejecimiento."
+  ],
+  "u": "https://insilico.com/news/cell170926en-ai-longevity-discovery-toolkit",
+  "n": "Insilico Medicine",
+  "g": "un-kit-de-ia-abierto-para-investigar-el-envejecimiento"
+ },
+ {
+  "id": "p3",
+  "c": "IA",
+  "s": "T",
+  "a": "red",
+  "t": "Precious3GPT cruza datos biológicos para buscar fármacos",
+  "f": "2026-12-02",
+  "r": "Un modelo que integra distintos tipos de datos sobre el envejecimiento.",
+  "b": [
+   "El trabajo se publicó en la revista Aging. El modelo combina datos biológicos para la investigación del envejecimiento y la búsqueda de medicamentos.",
+   "Es una herramienta de laboratorio: lo que proponga hay que comprobarlo después."
+  ],
+  "u": "https://www.aging-us.com/news-room/press-releases",
+  "n": "Aging",
+  "g": "precious3gpt-cruza-datos-biologicos-para-buscar-farmacos"
+ },
+ {
+  "id": "nat",
+  "c": "IA",
+  "s": "T",
+  "a": "hoja",
+  "t": "IA para encontrar compuestos naturales contra la edad",
+  "f": "2026-11-13",
+  "r": "Una revisión repasa cómo se usa para elegir candidatos y medir la edad biológica.",
+  "b": [
+   "La revisión, en la revista Biogerontology, reúne usos recientes de la IA: reutilizar fármacos, predecir dianas e identificar señales de envejecimiento.",
+   "Es un repaso de estudios, no un tratamiento nuevo."
+  ],
+  "u": "https://link.springer.com/article/10.1007/s10522-026-10543-9",
+  "n": "Biogerontology",
+  "g": "ia-para-encontrar-compuestos-naturales-contra-la-edad"
+ },
+ {
+  "id": "b1",
+  "c": "Guía",
+  "s": "",
+  "a": "raton",
+  "t": "Por qué lo que funciona en ratones casi nunca llega a la farmacia",
+  "f": "2026-12-31",
+  "r": "Vivimos más, enfermamos distinto y no crecemos en una jaula.",
+  "b": [
+   "Un ratón de laboratorio vive unos dos o tres años, come siempre lo mismo y es casi idéntico a sus compañeros de jaula. Tú no.",
+   "Por eso un tratamiento que le alarga la vida es solo una pista. Después hay que ver si es seguro en personas, a qué dosis y si de verdad cambia algo.",
+   "La próxima vez que leas que han revertido el envejecimiento, busca una palabra: ratones."
+  ],
+  "u": "",
+  "n": "",
+  "g": "por-que-lo-que-funciona-en-ratones-casi-nunca-llega-a-la-farmacia"
+ },
+ {
+  "id": "b2",
+  "c": "Guía",
+  "s": "",
+  "a": "reloj",
+  "t": "Relojes biológicos: qué mide de verdad tu edad biológica",
+  "f": "2026-12-31",
+  "r": "Dan un número muy goloso. Conviene saber de dónde sale.",
+  "b": [
+   "Un reloj biológico estima la edad a partir de señales del cuerpo, como marcas en el ADN o proteínas en la sangre.",
+   "Sirven para comparar grupos en un estudio. En una sola persona el resultado puede variar de un análisis a otro.",
+   "Y lo más importante: que baje el número no demuestra que vayas a vivir más."
+  ],
+  "u": "",
+  "n": "",
+  "g": "relojes-biologicos-que-mide-de-verdad-tu-edad-biologica"
+ },
+ {
+  "id": "b3",
+  "c": "Guía",
+  "s": "",
+  "a": "lupa",
+  "t": "Cinco preguntas para que no te vendan humo",
+  "f": "2026-12-31",
+  "r": "La lista rápida que usamos antes de publicar una noticia.",
+  "b": [
+   "¿En quién se probó? ¿Cuántos eran? ¿Había un grupo de comparación?",
+   "¿Quién da los datos: una revista científica o la empresa que vende el producto?",
+   "¿Qué se midió: que la gente viva mejor o solo un número en un análisis?"
+  ],
+  "u": "",
+  "n": "",
+  "g": "cinco-preguntas-para-que-no-te-vendan-humo"
+ }
+]
