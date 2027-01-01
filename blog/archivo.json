@@ -199,5 +199,22 @@
   "u": "",
   "n": "",
   "g": "cinco-preguntas-para-que-no-te-vendan-humo"
+ },
+ {
+  "id": "n-china-2000-celulas-madre",
+  "c": "Noticia",
+  "s": "A",
+  "a": "grasa",
+  "t": "China prueba células madre contra el envejecimiento en 2.000 personas",
+  "f": "2026-06-03",
+  "r": "Es un ensayo nacional con voluntarios de 50 años o más. Aún no hay resultados.",
+  "b": [
+   "Un gran hospital militar de Pekín coordina el ensayo, que reparte a los voluntarios al azar y los compara con un grupo de control. Busca a 2.000 personas de 50 años o más que hayan perdido capacidades o tengan riesgo de perderlas.",
+   "Recibirán por vía intravenosa células madre de cordón umbilical. El producto ya está autorizado en China, pero para otra cosa: una complicación grave de los trasplantes.",
+   "El freno: acaba de empezar a buscar voluntarios, así que no se sabe si funciona. La nota no aclara cuánto durará ni qué resultado medirán primero."
+  ],
+  "u": "https://www.news.cn/tech/20260603/6ee5678a34c641328350d293ae6fc7ad/c.html",
+  "n": "Xinhua (en chino)",
+  "g": "china-prueba-celulas-madre-contra-el-envejecimiento-en-2-000-personas"
  }
 ]
