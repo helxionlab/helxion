@@ -216,5 +216,39 @@
   "u": "https://www.news.cn/tech/20260603/6ee5678a34c641328350d293ae6fc7ad/c.html",
   "n": "Xinhua (en chino)",
   "g": "china-prueba-celulas-madre-contra-el-envejecimiento-en-2-000-personas"
+ },
+ {
+  "id": "n-japon-tm5614",
+  "c": "Noticia",
+  "s": "A",
+  "a": "molecula",
+  "t": "Una pastilla japonesa rebaja de 2 a 3 años la edad biológica en 20 personas",
+  "f": "2026-05-14",
+  "r": "Fueron cuatro meses de tratamiento, pero sin grupo de placebo.",
+  "b": [
+   "La Universidad de Tohoku dio el fármaco TM5614 a 20 personas de 50 a 75 años con hipertensión, diabetes, colesterol alto o enfermedad renal.",
+   "Dos relojes que leen marcas en el ADN bajaron 3,4 y 1,9 años de media. No hubo efectos adversos graves, aunque sí una alteración leve del hígado.",
+   "El freno: todos sabían que tomaban el fármaco y no hubo placebo para comparar. Los datos vienen de una nota de prensa, y que baje un reloj no demuestra que se viva más."
+  ],
+  "u": "https://www.tohoku.ac.jp/japanese/newimg/pressimg/tohokuuniv_press20260514_02web_tm5614.pdf",
+  "n": "Universidad de Tohoku (en japonés)",
+  "g": "una-pastilla-japonesa-rebaja-de-2-a-3-anos-la-edad-biologica-en-20-per"
+ },
+ {
+  "id": "n-japon-senoliticos-no-se-repite",
+  "c": "Noticia",
+  "s": "R",
+  "a": "lupa",
+  "t": "Dos tratamientos famosos contra las células viejas no superan la repetición",
+  "f": "2026-04-03",
+  "r": "Seis centros japoneses repitieron las pruebas en ratones y no vieron la mejora anunciada.",
+  "b": [
+   "Un equipo de Tokio había publicado que dos tratamientos eliminaban células envejecidas en ratones y mejoraban su salud. Son un inhibidor de la enzima GLS1 y un anticuerpo anti-PD-1.",
+   "La Universidad de Osaka y otros cinco centros lo repitieron, con los análisis a ciegas. No bajó la señal de células viejas en hígado, pulmón ni riñón, y tampoco mejoró la fuerza de agarre.",
+   "El freno: esto no descarta todos los fármacos de este tipo, y el autor de los estudios originales rebate la crítica. Repetir los experimentos es lo que separa la ciencia del humo."
+  ],
+  "u": "https://link.springer.com/article/10.1038/s44319-026-00740-5",
+  "n": "EMBO Reports",
+  "g": "dos-tratamientos-famosos-contra-las-celulas-viejas-no-superan-la-repet"
  }
 ]
