@@ -6,7 +6,7 @@
 
 ## Artículos
 
-- [AlphaFold donde esta el truco](https://helxion.com/blog/alphafold-donde-esta-el-truco.html): Vídeo. Solo en células o animales. AlphaFold, la IA de Google DeepMind, predijo la forma de más de 200 millones de proteínas y las publicó gratis. Aprendió con datos públicos. El…
+- [AlphaFold donde esta el truco](https://helxion.com/blog/alphafold-donde-esta-el-truco.html): Vídeo. Solo en células o animales. AlphaFold, la IA de Google DeepMind, predijo la forma de más de 200 millones de proteínas y las publicó gratis. Aprendió con datos públicos. El… Fuente: https://alphafold.ebi.ac.uk , https://deepmind.google/blog/alphafold-five-years-of-impact/
 - [¿Qué es AlphaFold y por qué ha cambiado la ciencia para siempre?](https://helxion.com/blog/que-es-alphafold-y-por-que-ha-cambiado-la-ciencia-para-siempre.html): Vídeo. En este vídeo explico de forma clara y directa qué es AlphaFold, la inteligencia artificial desarrollada por Google DeepMind, y por qué está…
 - [NAC y el tumor. El antioxidante que también protege al tumor](https://helxion.com/blog/nac-y-el-tumor-el-antioxidante-que-tambien-protege-al-tumor.html): Vídeo. Solo en células o animales. La NAC ayuda a fabricar glutatión, un antioxidante que protege tus células. En ratones con cáncer de pulmón, también aceleró los tumores. Fuente: https://pubmed.ncbi.nlm.nih.gov/24477002/
 - [China prueba células madre contra el envejecimiento en 2.000 personas](https://helxion.com/blog/china-prueba-celulas-madre-contra-el-envejecimiento-en-2-000-personas.html): Noticia. Probado en humanos, aún sin demostrar. Es un ensayo nacional con voluntarios de 50 años o más. Aún no hay resultados. Fuente: https://www.news.cn/tech/20260603/6ee5678a34c641328350d293ae6fc7ad/c.html
