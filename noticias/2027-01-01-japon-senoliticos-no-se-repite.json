@@ -1,0 +1,16 @@
+{
+ "id": "japon-senoliticos-no-se-repite",
+ "p": "Japón",
+ "s": "R",
+ "a": "lupa",
+ "f": "2026-04-03",
+ "t": "Dos tratamientos famosos contra las células viejas no superan la repetición",
+ "r": "Seis centros japoneses repitieron las pruebas en ratones y no vieron la mejora anunciada.",
+ "b": [
+  "Un equipo de Tokio había publicado que dos tratamientos eliminaban células envejecidas en ratones y mejoraban su salud. Son un inhibidor de la enzima GLS1 y un anticuerpo anti-PD-1.",
+  "La Universidad de Osaka y otros cinco centros lo repitieron, con los análisis a ciegas. No bajó la señal de células viejas en hígado, pulmón ni riñón, y tampoco mejoró la fuerza de agarre.",
+  "El freno: esto no descarta todos los fármacos de este tipo, y el autor de los estudios originales rebate la crítica. Repetir los experimentos es lo que separa la ciencia del humo."
+ ],
+ "u": "https://link.springer.com/article/10.1038/s44319-026-00740-5",
+ "n": "EMBO Reports"
+}
